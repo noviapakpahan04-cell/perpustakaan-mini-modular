@@ -52,4 +52,4 @@ def login_page(daftar_akun_list):
             return akun
 
     print("[ERROR] Username atau password salah.")
-    return None
+    return None 
